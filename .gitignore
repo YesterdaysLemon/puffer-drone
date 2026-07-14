@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Local training output. The curated baseline is committed separately.
+artifacts/checkpoints/
+artifacts/logs/
+artifacts/runs/
+!artifacts/baseline/
+!artifacts/baseline/**
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

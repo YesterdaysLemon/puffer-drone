@@ -1,0 +1,8 @@
+.git
+.github
+.venv
+__pycache__
+artifacts/checkpoints
+artifacts/logs
+artifacts/runs
+*.pyc

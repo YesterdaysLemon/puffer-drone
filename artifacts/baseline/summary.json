@@ -1,0 +1,354 @@
+{
+  "curve": {
+    "series": {
+      "env/hover/oob": 5,
+      "env/hover/perf": 5,
+      "env/perf": 5,
+      "env/race/completed": 5,
+      "env/race/oob": 5,
+      "env/race/perf": 5
+    },
+    "x_metric": "agent_steps"
+  },
+  "final_metrics": {
+    "SPS": 1528810.0,
+    "agent_steps": 88604672.0,
+    "env/episode_length": 1266.222412109375,
+    "env/episode_return": 450.9031066894531,
+    "env/hover/ema_dist": 0.03168773651123047,
+    "env/hover/ema_omega": 0.5748934149742126,
+    "env/hover/ema_vel": 0.09667903929948807,
+    "env/hover/episode_frac": 0.7458193898200989,
+    "env/hover/oob": 0.0,
+    "env/hover/perf": 0.6328392624855042,
+    "env/hover/score": 547.5004272460938,
+    "env/n": 598.0,
+    "env/perf": 0.7526037693023682,
+    "env/race/completed": 0.40789470076560974,
+    "env/race/episode_frac": 0.2541806101799011,
+    "env/race/oob": 0.07894736528396606,
+    "env/race/perf": 0.872368335723877,
+    "env/race/ring_collisions": 4.124999523162842,
+    "env/race/rings_passed": 8.848684310913086,
+    "env/race/score": 8.848684310913086,
+    "env/score": 278.174560546875,
+    "epoch": 676.0,
+    "loss/clipfrac": 0.1102227121591568,
+    "loss/entropy": 1.6054390668869019,
+    "loss/kl": 0.0005743469228036702,
+    "loss/old_kl": 0.0005281680496409535,
+    "loss/policy": -0.023801861330866814,
+    "loss/total": 0.5879423022270203,
+    "loss/value": 5.499055862426758,
+    "perf/eval_env": 0.03295179083943367,
+    "perf/eval_gpu": 0.21870216727256775,
+    "perf/rollout": 0.45226550102233887,
+    "perf/train": 0.19994989037513733,
+    "perf/train_forward": 0.17851391434669495,
+    "perf/train_misc": 0.021435968577861786,
+    "uptime": 58.62863898277283,
+    "util/cpu_mem_gb": 0.9292030334472656,
+    "util/gpu_mem": 71.32889556884766,
+    "util/gpu_percent": 59.0,
+    "util/vram_total_gb": 7.99560546875,
+    "util/vram_used_gb": 1.32763671875
+  },
+  "format": "pufferlib-4.0",
+  "hover_metrics": {
+    "env/hover/ema_dist": 0.03168773651123047,
+    "env/hover/ema_omega": 0.5748934149742126,
+    "env/hover/ema_vel": 0.09667903929948807,
+    "env/hover/episode_frac": 0.7458193898200989,
+    "env/hover/oob": 0.0,
+    "env/hover/perf": 0.6328392624855042,
+    "env/hover/score": 547.5004272460938
+  },
+  "metric_count": 41,
+  "parameters": {
+    "base": {},
+    "checkpoint_dir": "/workspace/artifacts/checkpoints",
+    "checkpoint_interval": 100,
+    "cudagraphs": 10,
+    "enemy_hidden_size": null,
+    "enemy_num_layers": null,
+    "env": {
+      "alpha_action": 0.0,
+      "alpha_hover": 1,
+      "alpha_omega": 0.0,
+      "alpha_vel": 0.0,
+      "cube_frac": 0.0,
+      "dr": 0.05,
+      "flag_frac": 0.0,
+      "hover_alpha_dist": 0.8120191629018807,
+      "hover_frac": 0.8332634358752755,
+      "hover_horizon": 1024,
+      "hover_target_dist": 5,
+      "max_rings": 10,
+      "num_drones": 64,
+      "race_alpha_dist": 2.8630645575928786,
+      "race_frac": 0.6878962707768624,
+      "race_horizon": 2048,
+      "ring_reward": 2.4450236350884,
+      "sphere_frac": 0.0,
+      "sphere_radius": 4.0,
+      "use_rk2": 0
+    },
+    "env_name": "drone",
+    "eval_episodes": 512,
+    "fps": 15,
+    "gif_path": "eval.gif",
+    "gpu_id": 0,
+    "load_enemy_model_path": null,
+    "load_id": null,
+    "load_model_path": null,
+    "log_dir": "/workspace/artifacts/logs",
+    "num_games": 4096,
+    "policy": {
+      "expansion_factor": 1,
+      "hidden_size": 64,
+      "num_layers": 2
+    },
+    "profile": false,
+    "rank": 0,
+    "render_mode": "auto",
+    "reset_state": true,
+    "save_frames": 0,
+    "seed": 42,
+    "selfplay": {
+      "elo_init": 0.0,
+      "elo_k": 16.0,
+      "enabled": 0,
+      "max_size": 16,
+      "min_games": 2048,
+      "opp_timeout_steps": 500000000,
+      "seed": 42,
+      "snapshot_interval": 1000000000,
+      "swap_winrate": 0.8
+    },
+    "slowly": false,
+    "sweep": {
+      "downsample": 5,
+      "early_stop_quantile": 0.3,
+      "goal": "maximize",
+      "gpus": 0,
+      "match_enemy_hidden_size": 0,
+      "match_enemy_model_path": "",
+      "match_enemy_num_layers": 0,
+      "match_num_games": 1024,
+      "max_runs": 1200,
+      "max_suggestion_cost": 3600,
+      "method": "Protein",
+      "metric": "perf",
+      "metric_distribution": "linear",
+      "policy": {
+        "hidden_size": {
+          "distribution": "uniform_pow2",
+          "max": 1024,
+          "min": 32,
+          "scale": "auto"
+        },
+        "num_layers": {
+          "distribution": "uniform",
+          "max": 8,
+          "min": 1,
+          "scale": "auto"
+        }
+      },
+      "prune_pareto": true,
+      "train": {
+        "beta1": {
+          "distribution": "logit_normal",
+          "max": 0.999,
+          "min": 0.5,
+          "scale": "auto"
+        },
+        "beta2": {
+          "distribution": "logit_normal",
+          "max": 0.99999,
+          "min": 0.9,
+          "scale": "auto"
+        },
+        "clip_coef": {
+          "distribution": "uniform",
+          "max": 1.0,
+          "min": 0.01,
+          "scale": "auto"
+        },
+        "ent_coef": {
+          "distribution": "log_normal",
+          "max": 0.2,
+          "min": 1e-05,
+          "scale": "auto"
+        },
+        "eps": {
+          "distribution": "log_normal",
+          "max": 0.0001,
+          "min": 1e-14,
+          "scale": "auto"
+        },
+        "gae_lambda": {
+          "distribution": "logit_normal",
+          "max": 0.995,
+          "min": 0.2,
+          "scale": "auto"
+        },
+        "gamma": {
+          "distribution": "logit_normal",
+          "max": 0.9999,
+          "min": 0.8,
+          "scale": "auto"
+        },
+        "horizon": {
+          "distribution": "uniform_pow2",
+          "max": 1024,
+          "min": 8,
+          "scale": "auto"
+        },
+        "learning_rate": {
+          "distribution": "log_normal",
+          "max": 0.1,
+          "min": 1e-05,
+          "scale": 0.5
+        },
+        "max_grad_norm": {
+          "distribution": "uniform",
+          "max": 5.0,
+          "min": 0.1,
+          "scale": "auto"
+        },
+        "prio_alpha": {
+          "distribution": "uniform",
+          "max": 1.0,
+          "min": 0.0,
+          "scale": "auto"
+        },
+        "prio_beta0": {
+          "distribution": "uniform",
+          "max": 1.0,
+          "min": 0.0,
+          "scale": "auto"
+        },
+        "replay_ratio": {
+          "distribution": "uniform",
+          "max": 4.0,
+          "min": 0.25,
+          "scale": "auto"
+        },
+        "total_timesteps": {
+          "distribution": "log_normal",
+          "max": 100000000000.0,
+          "min": 30000000.0,
+          "scale": "time"
+        },
+        "vf_clip_coef": {
+          "distribution": "uniform",
+          "max": 5.0,
+          "min": 0.01,
+          "scale": "auto"
+        },
+        "vf_coef": {
+          "distribution": "uniform",
+          "max": 5.0,
+          "min": 0.1,
+          "scale": "auto"
+        },
+        "vtrace_c_clip": {
+          "distribution": "uniform",
+          "max": 5.0,
+          "min": 0.1,
+          "scale": "auto"
+        },
+        "vtrace_rho_clip": {
+          "distribution": "uniform",
+          "max": 5.0,
+          "min": 0.1,
+          "scale": "auto"
+        }
+      },
+      "use_gpu": true,
+      "vec": {
+        "num_buffers": {
+          "distribution": "uniform",
+          "max": 8,
+          "min": 1,
+          "scale": "auto"
+        }
+      }
+    },
+    "sweep.policy.hidden_size": {},
+    "sweep.policy.num_layers": {},
+    "sweep.train.beta1": {},
+    "sweep.train.beta2": {},
+    "sweep.train.clip_coef": {},
+    "sweep.train.ent_coef": {},
+    "sweep.train.eps": {},
+    "sweep.train.gae_lambda": {},
+    "sweep.train.gamma": {},
+    "sweep.train.horizon": {},
+    "sweep.train.learning_rate": {},
+    "sweep.train.max_grad_norm": {},
+    "sweep.train.prio_alpha": {},
+    "sweep.train.prio_beta0": {},
+    "sweep.train.replay_ratio": {},
+    "sweep.train.total_timesteps": {},
+    "sweep.train.vf_clip_coef": {},
+    "sweep.train.vf_coef": {},
+    "sweep.train.vtrace_c_clip": {},
+    "sweep.train.vtrace_rho_clip": {},
+    "sweep.vec.num_buffers": {},
+    "tag": "reference",
+    "torch": {
+      "decoder": "DefaultDecoder",
+      "encoder": "DefaultEncoder",
+      "network": "MinGRU"
+    },
+    "train": {
+      "anneal_ent_coef": 0,
+      "anneal_lr": 1,
+      "beta1": 0.9349722808636886,
+      "beta2": 0.9,
+      "clip_coef": 0.05128371403269373,
+      "ent_coef": 4.696130967260617e-05,
+      "eps": 2.947595291085368e-14,
+      "gae_lambda": 0.9482649804656037,
+      "gamma": 0.9881859783105877,
+      "gpus": 1,
+      "horizon": 64,
+      "learning_rate": 0.009470453254078422,
+      "max_grad_norm": 1.4133356803570938,
+      "min_ent_coef_ratio": 0.1,
+      "min_lr_ratio": 0,
+      "minibatch_size": 16384,
+      "prio_alpha": 0.2056097946119157,
+      "prio_beta0": 0.7547212669825754,
+      "replay_ratio": 2.253065396569355,
+      "seed": 42,
+      "total_timesteps": 88650750,
+      "vf_clip_coef": 1.200252076345663,
+      "vf_coef": 0.11125903992665012,
+      "vtrace_c_clip": 2.902740049693881,
+      "vtrace_rho_clip": 1.5005124861512968
+    },
+    "vec": {
+      "num_buffers": 8,
+      "num_threads": 1,
+      "total_agents": 2048
+    },
+    "wandb": false,
+    "wandb_group": "debug",
+    "wandb_project": "puffer4",
+    "world_size": 1
+  },
+  "primary_metric": "env/perf",
+  "race_metrics": {
+    "env/race/completed": 0.40789470076560974,
+    "env/race/episode_frac": 0.2541806101799011,
+    "env/race/oob": 0.07894736528396606,
+    "env/race/perf": 0.872368335723877,
+    "env/race/ring_collisions": 4.124999523162842,
+    "env/race/rings_passed": 8.848684310913086,
+    "env/race/score": 8.848684310913086
+  },
+  "sample_count": 5,
+  "source": "training-log.json"
+}

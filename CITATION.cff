@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If this training harness is useful, please cite the repository and PufferLib."
+title: "Puffer Drone: reproducible 3D quadrotor reinforcement learning"
+type: software
+authors:
+  - family-names: "Afshan"
+    given-names: "Alireza"
+repository-code: "https://github.com/YesterdaysLemon/puffer-drone"
+license: MIT
+version: 0.1.0
+date-released: 2026-07-14
+references:
+  - type: software
+    title: "PufferLib"
+    repository-code: "https://github.com/PufferAI/PufferLib"

@@ -1,0 +1,275 @@
+{
+  "base": {},
+  "checkpoint_dir": "/workspace/artifacts/checkpoints",
+  "checkpoint_interval": 100,
+  "cudagraphs": 10,
+  "enemy_hidden_size": null,
+  "enemy_num_layers": null,
+  "env": {
+    "alpha_action": 0.0,
+    "alpha_hover": 1,
+    "alpha_omega": 0.0,
+    "alpha_vel": 0.0,
+    "cube_frac": 0.0,
+    "dr": 0.05,
+    "flag_frac": 0.0,
+    "hover_alpha_dist": 0.8120191629018807,
+    "hover_frac": 0.8332634358752755,
+    "hover_horizon": 1024,
+    "hover_target_dist": 5,
+    "max_rings": 10,
+    "num_drones": 64,
+    "race_alpha_dist": 2.8630645575928786,
+    "race_frac": 0.6878962707768624,
+    "race_horizon": 2048,
+    "ring_reward": 2.4450236350884,
+    "sphere_frac": 0.0,
+    "sphere_radius": 4.0,
+    "use_rk2": 0
+  },
+  "env_name": "drone",
+  "eval_episodes": 512,
+  "fps": 15,
+  "gif_path": "eval.gif",
+  "gpu_id": 0,
+  "load_enemy_model_path": null,
+  "load_id": null,
+  "load_model_path": null,
+  "log_dir": "/workspace/artifacts/logs",
+  "num_games": 4096,
+  "policy": {
+    "expansion_factor": 1,
+    "hidden_size": 64,
+    "num_layers": 2
+  },
+  "profile": false,
+  "rank": 0,
+  "render_mode": "auto",
+  "reset_state": true,
+  "save_frames": 0,
+  "seed": 42,
+  "selfplay": {
+    "elo_init": 0.0,
+    "elo_k": 16.0,
+    "enabled": 0,
+    "max_size": 16,
+    "min_games": 2048,
+    "opp_timeout_steps": 500000000,
+    "seed": 42,
+    "snapshot_interval": 1000000000,
+    "swap_winrate": 0.8
+  },
+  "slowly": false,
+  "sweep": {
+    "downsample": 5,
+    "early_stop_quantile": 0.3,
+    "goal": "maximize",
+    "gpus": 0,
+    "match_enemy_hidden_size": 0,
+    "match_enemy_model_path": "",
+    "match_enemy_num_layers": 0,
+    "match_num_games": 1024,
+    "max_runs": 1200,
+    "max_suggestion_cost": 3600,
+    "method": "Protein",
+    "metric": "perf",
+    "metric_distribution": "linear",
+    "policy": {
+      "hidden_size": {
+        "distribution": "uniform_pow2",
+        "max": 1024,
+        "min": 32,
+        "scale": "auto"
+      },
+      "num_layers": {
+        "distribution": "uniform",
+        "max": 8,
+        "min": 1,
+        "scale": "auto"
+      }
+    },
+    "prune_pareto": true,
+    "train": {
+      "beta1": {
+        "distribution": "logit_normal",
+        "max": 0.999,
+        "min": 0.5,
+        "scale": "auto"
+      },
+      "beta2": {
+        "distribution": "logit_normal",
+        "max": 0.99999,
+        "min": 0.9,
+        "scale": "auto"
+      },
+      "clip_coef": {
+        "distribution": "uniform",
+        "max": 1.0,
+        "min": 0.01,
+        "scale": "auto"
+      },
+      "ent_coef": {
+        "distribution": "log_normal",
+        "max": 0.2,
+        "min": 1e-05,
+        "scale": "auto"
+      },
+      "eps": {
+        "distribution": "log_normal",
+        "max": 0.0001,
+        "min": 1e-14,
+        "scale": "auto"
+      },
+      "gae_lambda": {
+        "distribution": "logit_normal",
+        "max": 0.995,
+        "min": 0.2,
+        "scale": "auto"
+      },
+      "gamma": {
+        "distribution": "logit_normal",
+        "max": 0.9999,
+        "min": 0.8,
+        "scale": "auto"
+      },
+      "horizon": {
+        "distribution": "uniform_pow2",
+        "max": 1024,
+        "min": 8,
+        "scale": "auto"
+      },
+      "learning_rate": {
+        "distribution": "log_normal",
+        "max": 0.1,
+        "min": 1e-05,
+        "scale": 0.5
+      },
+      "max_grad_norm": {
+        "distribution": "uniform",
+        "max": 5.0,
+        "min": 0.1,
+        "scale": "auto"
+      },
+      "prio_alpha": {
+        "distribution": "uniform",
+        "max": 1.0,
+        "min": 0.0,
+        "scale": "auto"
+      },
+      "prio_beta0": {
+        "distribution": "uniform",
+        "max": 1.0,
+        "min": 0.0,
+        "scale": "auto"
+      },
+      "replay_ratio": {
+        "distribution": "uniform",
+        "max": 4.0,
+        "min": 0.25,
+        "scale": "auto"
+      },
+      "total_timesteps": {
+        "distribution": "log_normal",
+        "max": 100000000000.0,
+        "min": 30000000.0,
+        "scale": "time"
+      },
+      "vf_clip_coef": {
+        "distribution": "uniform",
+        "max": 5.0,
+        "min": 0.01,
+        "scale": "auto"
+      },
+      "vf_coef": {
+        "distribution": "uniform",
+        "max": 5.0,
+        "min": 0.1,
+        "scale": "auto"
+      },
+      "vtrace_c_clip": {
+        "distribution": "uniform",
+        "max": 5.0,
+        "min": 0.1,
+        "scale": "auto"
+      },
+      "vtrace_rho_clip": {
+        "distribution": "uniform",
+        "max": 5.0,
+        "min": 0.1,
+        "scale": "auto"
+      }
+    },
+    "use_gpu": true,
+    "vec": {
+      "num_buffers": {
+        "distribution": "uniform",
+        "max": 8,
+        "min": 1,
+        "scale": "auto"
+      }
+    }
+  },
+  "sweep.policy.hidden_size": {},
+  "sweep.policy.num_layers": {},
+  "sweep.train.beta1": {},
+  "sweep.train.beta2": {},
+  "sweep.train.clip_coef": {},
+  "sweep.train.ent_coef": {},
+  "sweep.train.eps": {},
+  "sweep.train.gae_lambda": {},
+  "sweep.train.gamma": {},
+  "sweep.train.horizon": {},
+  "sweep.train.learning_rate": {},
+  "sweep.train.max_grad_norm": {},
+  "sweep.train.prio_alpha": {},
+  "sweep.train.prio_beta0": {},
+  "sweep.train.replay_ratio": {},
+  "sweep.train.total_timesteps": {},
+  "sweep.train.vf_clip_coef": {},
+  "sweep.train.vf_coef": {},
+  "sweep.train.vtrace_c_clip": {},
+  "sweep.train.vtrace_rho_clip": {},
+  "sweep.vec.num_buffers": {},
+  "tag": "reference",
+  "torch": {
+    "decoder": "DefaultDecoder",
+    "encoder": "DefaultEncoder",
+    "network": "MinGRU"
+  },
+  "train": {
+    "anneal_ent_coef": 0,
+    "anneal_lr": 1,
+    "beta1": 0.9349722808636886,
+    "beta2": 0.9,
+    "clip_coef": 0.05128371403269373,
+    "ent_coef": 4.696130967260617e-05,
+    "eps": 2.947595291085368e-14,
+    "gae_lambda": 0.9482649804656037,
+    "gamma": 0.9881859783105877,
+    "gpus": 1,
+    "horizon": 64,
+    "learning_rate": 0.009470453254078422,
+    "max_grad_norm": 1.4133356803570938,
+    "min_ent_coef_ratio": 0.1,
+    "min_lr_ratio": 0,
+    "minibatch_size": 16384,
+    "prio_alpha": 0.2056097946119157,
+    "prio_beta0": 0.7547212669825754,
+    "replay_ratio": 2.253065396569355,
+    "seed": 42,
+    "total_timesteps": 88650750,
+    "vf_clip_coef": 1.200252076345663,
+    "vf_coef": 0.11125903992665012,
+    "vtrace_c_clip": 2.902740049693881,
+    "vtrace_rho_clip": 1.5005124861512968
+  },
+  "vec": {
+    "num_buffers": 8,
+    "num_threads": 1,
+    "total_agents": 2048
+  },
+  "wandb": false,
+  "wandb_group": "debug",
+  "wandb_project": "puffer4",
+  "world_size": 1
+}

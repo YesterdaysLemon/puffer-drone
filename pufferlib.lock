@@ -1,0 +1,4 @@
+repository=https://github.com/PufferAI/PufferLib.git
+branch=4.0
+commit=373723f10be77e175a879223d872bd92a57a8fc4
+environment=ocean/drone
